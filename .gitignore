@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vim/Emacs
+*.swp
+*.swo
+*~
+\#*\#
+
+# Node (if using any build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+_site/
+
+# Logs
+*.log
+
+# OS thumbnails / metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
